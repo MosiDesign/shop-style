@@ -1,0 +1,52 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fefefe04;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header h1 {
+    margin-top: 50px;
+    margin-bottom: 150px;
+}
+
+main {
+    width: 100%;
+    height: 100%;
+    
+}
+
+div.groub {
+    display: inline-block;
+    width: 25%;
+    min-height: 450px;
+    border: 1px solid gainsboro;
+    margin: 0 10px 0 10px;
+}
+
+main h3 {
+    color: #0000008f;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    
+}
+
+main h2 {
+    margin-bottom: 50px;
+}
+
+main h1 {
+    margin-bottom:70px;
+}
+
+button {
+    width: 90%;
+    height: 50px;
+    border: 1px solid gray;
+    border-radius: 7px;
+}
